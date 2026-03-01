@@ -1,0 +1,17 @@
+# macOS 端自动化执行中枢 - 依赖列表
+#
+# 技术栈选型理由:
+# - FastAPI: 轻量级 Python Web 框架，原生支持异步 (async/await)，非阻塞响应能力强
+# - Playwright: 跨浏览器自动化工具，支持 Apple Silicon，稳定性高，内置等待机制
+# - yt-dlp: 功能强大的视频下载工具，支持 YouTube 等多平台
+# - uvicorn: ASGI 服务器，运行 FastAPI 应用
+# - python-dotenv: 环境变量管理
+
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+playwright>=1.40.0
+yt-dlp>=2023.10.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+aiohttp>=3.9.0
+PyQt5>=5.15.0
